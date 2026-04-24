@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Letter Memory Match</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=DynaPuff:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <main class="quiz-shell">
+      <section class="intro-card" id="intro-card">
+        <p class="eyebrow">Our little anniversary surprise</p>
+        <h1>Love Letter Memory Match</h1>
+        <p class="intro-copy">
+          Little present for u at the end^^
+        </p>
+        <div class="intro-charms" aria-hidden="true">
+          <span>♡</span>
+          <span>✿</span>
+          <span>♡</span>
+        </div>
+        <button class="start-button" id="start-button" type="button">
+          Challenge Accepted!
+        </button>
+      </section>
+
+      <section class="quiz-card hidden" id="quiz-card" aria-live="polite">
+        <div class="quiz-topline">
+          <span class="badge" id="question-count">Question 1 / 10</span>
+          <span class="badge badge-soft" id="score-count">Score 0</span>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="question-wrap">
+          <p class="question-label" id="question-label">Pick the right answer</p>
+          <h2 id="question-text"></h2>
+          <p class="question-hint hidden" id="question-hint"></p>
+        </div>
+
+        <div class="question-media hidden" id="question-media"></div>
+
+        <div class="choices" id="choices"></div>
+
+        <p class="feedback" id="feedback"></p>
+
+        <button class="next-button hidden" id="next-button" type="button">
+          Next love note
+        </button>
+      </section>
+
+      <section class="result-card hidden" id="result-card" aria-live="polite">
+        <p class="eyebrow">All done, sweetheart</p>
+        <h2 id="result-title"></h2>
+        <p class="result-copy" id="result-copy"></p>
+        <div class="result-hearts" id="result-hearts" aria-hidden="true"></div>
+        <div class="result-video" id="result-video"></div>
+        <button class="start-button" id="restart-button" type="button">
+          Play again
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
